@@ -59,7 +59,7 @@ FICA requirements, not commission rates. See /editorial-policy.html.
 
 - [About BetSorted](https://betsorted.co.za/about.html)
 - [Editorial policy](https://betsorted.co.za/editorial-policy.html): How we rank operators and handle affiliate links.
-- [Responsible gambling](https://betsorted.co.za/responsible-gambling.html): SA support lines and self-exclusion. 18+ only.
+- [Responsible gambling](https://betsorted.co.za/responsible-gambling.html): SA support lines and self-exclusion.
 - [Contact](https://betsorted.co.za/contact.html)
 
 ## Optional

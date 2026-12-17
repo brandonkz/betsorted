@@ -659,7 +659,7 @@
           '<h3>Your shortlist</h3>' +
           '<p>' + buildSummary(state.answers) + '</p>' +
           '<div class="site-matcher-result-list">' + cardsHtml + '</div>' +
-          '<div class="site-matcher-footer">18+ only. Gamble responsibly. <a href="/responsible-gambling.html">Responsible gambling</a> · NRGP 0800 006 008</div>' +
+          '<div class="site-matcher-footer">Gamble responsibly. <a href="/responsible-gambling.html">Responsible gambling</a> · NRGP 0800 006 008</div>' +
           '<div class="site-matcher-actions">' +
             '<button class="site-matcher-back" type="button">Back</button>' +
             '<button class="site-matcher-reset" type="button">Start again</button>' +

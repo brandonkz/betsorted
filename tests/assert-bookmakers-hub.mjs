@@ -51,7 +51,7 @@ if (!/"@type": "ItemList"/.test(html) || !/"numberOfItems": 17/.test(html)) {
   failures.push('Bookmakers hub ItemList schema missing or wrong size');
 }
 
-if (!html.includes('0800 006 008') || !html.includes('18+ only')) {
+if (!html.includes('0800 006 008')) {
   failures.push('Responsible gambling notice or NRGP number missing from bookmakers hub');
 }
 

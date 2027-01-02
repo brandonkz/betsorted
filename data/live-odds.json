@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T21:51:55.715Z",
-  "updatedDisplay": "Fri Jan 1, 9:51 PM",
+  "updated": "2027-01-02T10:56:29.895Z",
+  "updatedDisplay": "Sat Jan 2, 10:56 AM",
   "matches": [
     {
       "sport": "soccer",
@@ -14,14 +14,21 @@
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 1.84,
+          "odds": 1.85,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.84,
+          "odds": 1.85,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 1.85,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -33,9 +40,9 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 1.84,
+          "name": "Coral",
+          "key": "coral",
+          "odds": 1.83,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -52,6 +59,27 @@
           "odds": 1.8,
           "url": "#",
           "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 1.8,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 1.8,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 1.8,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
         },
         {
           "name": "888sport",
@@ -75,27 +103,6 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Coral",
-          "key": "coral",
-          "odds": 1.8,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 1.75,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 1.75,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
-        },
-        {
           "name": "Paddy Power",
           "key": "paddypower",
           "odds": 1.75,
@@ -110,13 +117,6 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 1.75,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Betfair Sportsbook",
           "key": "betfair_sb_uk",
           "odds": 1.75,
@@ -124,16 +124,23 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 1.74,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "LiveScore Bet",
           "key": "livescorebet",
-          "odds": 1.73,
+          "odds": 1.74,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Virgin Bet",
           "key": "virginbet",
-          "odds": 1.73,
+          "odds": 1.74,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -163,6 +170,34 @@
       "datetime": "2027-01-02T15:00:00Z",
       "bookmakers": [
         {
+          "name": "Matchbook",
+          "key": "matchbook",
+          "odds": 1.17,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "William Hill",
+          "key": "williamhill",
+          "odds": 1.17,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
+          "odds": 1.17,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 1.17,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Betfair",
           "key": "betfair_ex_uk",
           "odds": 1.17,
@@ -184,22 +219,29 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Matchbook",
-          "key": "matchbook",
-          "odds": 1.16,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 1.16,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Unibet (UK)",
           "key": "unibet_uk",
+          "odds": 1.16,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
+          "odds": 1.16,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Virgin Bet",
+          "key": "virginbet",
+          "odds": 1.16,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
           "odds": 1.15,
           "url": "#",
           "isSouthAfrica": false
@@ -212,23 +254,16 @@
           "isSouthAfrica": true
         },
         {
-          "name": "Grosvenor",
-          "key": "grosvenor",
+          "name": "888sport",
+          "key": "sport888",
           "odds": 1.15,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "William Hill",
-          "key": "williamhill",
-          "odds": 1.14,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
-          "odds": 1.14,
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 1.15,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -240,43 +275,36 @@
           "isSouthAfrica": false
         },
         {
-          "name": "888sport",
-          "key": "sport888",
-          "odds": 1.14,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 1.14,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Virgin Bet",
-          "key": "virginbet",
-          "odds": 1.14,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "LeoVegas",
           "key": "leovegas",
-          "odds": 1.13,
+          "odds": 1.14,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair Sportsbook",
           "key": "betfair_sb_uk",
-          "odds": 1.13,
+          "odds": 1.14,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Paddy Power",
           "key": "paddypower",
+          "odds": 1.12,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Bet Victor",
+          "key": "betvictor",
+          "odds": 1.11,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betano (UK)",
+          "key": "betano_uk",
           "odds": 1.11,
           "url": "#",
           "isSouthAfrica": false
@@ -285,20 +313,6 @@
           "name": "Sky Bet",
           "key": "skybet",
           "odds": 1.11,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Bet Victor",
-          "key": "betvictor",
-          "odds": 1.1,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betano (UK)",
-          "key": "betano_uk",
-          "odds": 1.1,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -316,21 +330,21 @@
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 1.6,
+          "odds": 1.59,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.6,
+          "odds": 1.59,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 1.6,
+          "odds": 1.59,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -356,36 +370,22 @@
           "isSouthAfrica": false
         },
         {
-          "name": "888sport",
-          "key": "sport888",
-          "odds": 1.57,
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
+          "odds": 1.56,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Coral",
-          "key": "coral",
-          "odds": 1.57,
+          "name": "Virgin Bet",
+          "key": "virginbet",
+          "odds": 1.56,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair Sportsbook",
-          "key": "betfair_sb_uk",
-          "odds": 1.57,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 1.55,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LeoVegas",
-          "key": "leovegas",
+          "name": "BoyleSports",
+          "key": "boylesports",
           "odds": 1.55,
           "url": "#",
           "isSouthAfrica": false
@@ -398,11 +398,46 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Coral",
+          "key": "coral",
+          "odds": 1.55,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfair Sportsbook",
+          "key": "betfair_sb_uk",
+          "odds": 1.55,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 1.53,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Betway 🇿🇦",
           "key": "betway",
           "odds": 1.53,
           "url": "https://betway.co.za",
           "isSouthAfrica": true
+        },
+        {
+          "name": "888sport",
+          "key": "sport888",
+          "odds": 1.53,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 1.53,
+          "url": "#",
+          "isSouthAfrica": false
         },
         {
           "name": "Paddy Power",
@@ -414,27 +449,13 @@
         {
           "name": "Sky Bet",
           "key": "skybet",
-          "odds": 1.53,
+          "odds": 1.5,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Grosvenor",
           "key": "grosvenor",
-          "odds": 1.53,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 1.5,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Virgin Bet",
-          "key": "virginbet",
           "odds": 1.5,
           "url": "#",
           "isSouthAfrica": false
@@ -465,6 +486,13 @@
       "datetime": "2027-01-02T15:00:00Z",
       "bookmakers": [
         {
+          "name": "Coral",
+          "key": "coral",
+          "odds": 1.28,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Matchbook",
           "key": "matchbook",
           "odds": 1.25,
@@ -479,15 +507,15 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
           "odds": 1.25,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Coral",
-          "key": "coral",
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
           "odds": 1.25,
           "url": "#",
           "isSouthAfrica": false
@@ -496,13 +524,6 @@
           "name": "Ladbrokes",
           "key": "ladbrokes_uk",
           "odds": 1.25,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
-          "odds": 1.23,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -516,6 +537,20 @@
         {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
+          "odds": 1.22,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 1.22,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
           "odds": 1.22,
           "url": "#",
           "isSouthAfrica": false
@@ -535,23 +570,23 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair Sportsbook",
-          "key": "betfair_sb_uk",
+          "name": "LeoVegas",
+          "key": "leovegas",
           "odds": 1.22,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 1.21,
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
+          "odds": 1.22,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 1.2,
+          "name": "Betfair Sportsbook",
+          "key": "betfair_sb_uk",
+          "odds": 1.22,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -577,30 +612,23 @@
           "isSouthAfrica": false
         },
         {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 1.18,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Virgin Bet",
           "key": "virginbet",
-          "odds": 1.18,
+          "odds": 1.2,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 1.17,
+          "odds": 1.18,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 1.17,
+          "odds": 1.18,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -651,13 +679,6 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
-          "odds": 1.9,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Unibet (UK)",
           "key": "unibet_uk",
           "odds": 1.9,
@@ -672,11 +693,11 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 1.88,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 1.87,
+          "url": "#",
+          "isSouthAfrica": false
         },
         {
           "name": "William Hill",
@@ -693,6 +714,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 1.85,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
           "name": "888sport",
           "key": "sport888",
           "odds": 1.85,
@@ -707,16 +735,30 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Paddy Power",
-          "key": "paddypower",
+          "name": "Sky Bet",
+          "key": "skybet",
           "odds": 1.85,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Sky Bet",
-          "key": "skybet",
-          "odds": 1.85,
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
+          "odds": 1.83,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 1.83,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
+          "odds": 1.83,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -728,16 +770,9 @@
           "isSouthAfrica": false
         },
         {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 1.8,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Virgin Bet",
           "key": "virginbet",
-          "odds": 1.8,
+          "odds": 1.81,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -767,6 +802,27 @@
       "datetime": "2027-01-02T15:00:00Z",
       "bookmakers": [
         {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 2.12,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 2.12,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Matchbook",
+          "key": "matchbook",
+          "odds": 2.12,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Unibet (UK)",
           "key": "unibet_uk",
           "odds": 2.1,
@@ -774,36 +830,8 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 2.1,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 2.1,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Matchbook",
-          "key": "matchbook",
-          "odds": 2.1,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
-          "odds": 2.05,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LeoVegas",
-          "key": "leovegas",
+          "name": "Ladbrokes",
+          "key": "ladbrokes_uk",
           "odds": 2.05,
           "url": "#",
           "isSouthAfrica": false
@@ -816,8 +844,29 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Betfair Sportsbook",
+          "key": "betfair_sb_uk",
+          "odds": 2.05,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 2.02,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Casumo",
           "key": "casumo",
+          "odds": 2,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
           "odds": 2,
           "url": "#",
           "isSouthAfrica": false
@@ -830,8 +879,8 @@
           "isSouthAfrica": true
         },
         {
-          "name": "Ladbrokes",
-          "key": "ladbrokes_uk",
+          "name": "BoyleSports",
+          "key": "boylesports",
           "odds": 2,
           "url": "#",
           "isSouthAfrica": false
@@ -865,44 +914,37 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair Sportsbook",
-          "key": "betfair_sb_uk",
-          "odds": 2,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 1.96,
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
+          "odds": 1.97,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 1.93,
+          "odds": 1.95,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 1.93,
+          "odds": 1.95,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 1.93,
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 1.95,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Virgin Bet",
           "key": "virginbet",
-          "odds": 1.93,
+          "odds": 1.95,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -920,119 +962,77 @@
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 2.28,
+          "odds": 2.2,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 2.28,
+          "odds": 2.2,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 2.28,
+          "odds": 2.2,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
-          "odds": 2.25,
+          "odds": 2.15,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 2.23,
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 2.15,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Unibet (UK)",
           "key": "unibet_uk",
-          "odds": 2.2,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "William Hill",
-          "key": "williamhill",
-          "odds": 2.2,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Coral",
-          "key": "coral",
-          "odds": 2.2,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Ladbrokes",
-          "key": "ladbrokes_uk",
-          "odds": 2.2,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfair Sportsbook",
-          "key": "betfair_sb_uk",
-          "odds": 2.2,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 2.18,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 2.18,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Virgin Bet",
-          "key": "virginbet",
-          "odds": 2.18,
+          "odds": 2.15,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Casumo",
           "key": "casumo",
-          "odds": 2.15,
+          "odds": 2.1,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betway 🇿🇦",
           "key": "betway",
-          "odds": 2.15,
+          "odds": 2.1,
           "url": "https://betway.co.za",
           "isSouthAfrica": true
         },
         {
           "name": "888sport",
           "key": "sport888",
-          "odds": 2.15,
+          "odds": 2.1,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 2.1,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Paddy Power",
           "key": "paddypower",
-          "odds": 2.15,
+          "odds": 2.1,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -1044,16 +1044,65 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 2.1,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
+          "odds": 2.1,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "William Hill",
+          "key": "williamhill",
+          "odds": 2.1,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Coral",
+          "key": "coral",
+          "odds": 2.1,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Ladbrokes",
+          "key": "ladbrokes_uk",
+          "odds": 2.1,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfair Sportsbook",
+          "key": "betfair_sb_uk",
+          "odds": 2.1,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Virgin Bet",
+          "key": "virginbet",
+          "odds": 2.08,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 2,
+          "odds": 1.95,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 2,
+          "odds": 1.95,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -1130,6 +1179,13 @@
           "odds": 1.77,
           "url": "https://betway.co.za",
           "isSouthAfrica": true
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 1.75,
+          "url": "#",
+          "isSouthAfrica": false
         },
         {
           "name": "Casumo",
@@ -1220,6 +1276,13 @@
       "datetime": "2027-01-03T16:30:00Z",
       "bookmakers": [
         {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 1.72,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Betfair",
           "key": "betfair_ex_uk",
           "odds": 1.72,
@@ -1234,36 +1297,50 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 1.71,
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
+          "odds": 1.7,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
-          "odds": 1.67,
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 1.7,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Unibet (UK)",
           "key": "unibet_uk",
-          "odds": 1.67,
+          "odds": 1.7,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betway 🇿🇦",
           "key": "betway",
-          "odds": 1.67,
+          "odds": 1.7,
           "url": "https://betway.co.za",
           "isSouthAfrica": true
         },
         {
-          "name": "Sky Bet",
-          "key": "skybet",
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 1.67,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "888sport",
+          "key": "sport888",
+          "odds": 1.67,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
           "odds": 1.67,
           "url": "#",
           "isSouthAfrica": false
@@ -1290,9 +1367,9 @@
           "isSouthAfrica": false
         },
         {
-          "name": "888sport",
-          "key": "sport888",
-          "odds": 1.65,
+          "name": "Betfair Sportsbook",
+          "key": "betfair_sb_uk",
+          "odds": 1.67,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -1304,22 +1381,15 @@
           "isSouthAfrica": false
         },
         {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 1.64,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 1.62,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Grosvenor",
           "key": "grosvenor",
+          "odds": 1.63,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Sky Bet",
+          "key": "skybet",
           "odds": 1.62,
           "url": "#",
           "isSouthAfrica": false
@@ -1327,28 +1397,28 @@
         {
           "name": "LiveScore Bet",
           "key": "livescorebet",
-          "odds": 1.6,
+          "odds": 1.61,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Virgin Bet",
           "key": "virginbet",
-          "odds": 1.6,
+          "odds": 1.61,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 1.57,
+          "odds": 1.6,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 1.57,
+          "odds": 1.6,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -1366,14 +1436,14 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.58,
+          "odds": 1.59,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 1.58,
+          "odds": 1.59,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -1420,8 +1490,22 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 1.53,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
           "name": "888sport",
           "key": "sport888",
+          "odds": 1.53,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
           "odds": 1.53,
           "url": "#",
           "isSouthAfrica": false
@@ -1460,13 +1544,6 @@
           "odds": 1.5,
           "url": "#",
           "isSouthAfrica": false
-        },
-        {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 1.5,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
         },
         {
           "name": "Virgin Bet",
@@ -1508,135 +1585,142 @@
       "datetime": "2027-01-05T19:30:00Z",
       "bookmakers": [
         {
-          "name": "Matchbook",
-          "key": "matchbook",
-          "odds": 3.1,
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 3.25,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 3,
+          "name": "Matchbook",
+          "key": "matchbook",
+          "odds": 3.25,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 3,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
-          "odds": 2.85,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 2.8,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
-          "odds": 2.8,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 2.8,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Coral",
-          "key": "coral",
-          "odds": 2.8,
+          "odds": 3.25,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Paddy Power",
           "key": "paddypower",
-          "odds": 2.75,
+          "odds": 3.1,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
+          "odds": 3.1,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
+          "odds": 3.1,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Sky Bet",
           "key": "skybet",
-          "odds": 2.75,
+          "odds": 3.1,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "888sport",
-          "key": "sport888",
-          "odds": 2.75,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "William Hill",
-          "key": "williamhill",
-          "odds": 2.75,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Virgin Bet",
-          "key": "virginbet",
-          "odds": 2.75,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 2.75,
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 3.1,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Ladbrokes",
           "key": "ladbrokes_uk",
-          "odds": 2.75,
+          "odds": 3.1,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Coral",
+          "key": "coral",
+          "odds": 3.1,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Casumo",
           "key": "casumo",
-          "odds": 2.7,
+          "odds": 3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "888sport",
+          "key": "sport888",
+          "odds": 3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "William Hill",
+          "key": "williamhill",
+          "odds": 3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 2.95,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betway 🇿🇦",
           "key": "betway",
-          "odds": 2.7,
+          "odds": 2.9,
           "url": "https://betway.co.za",
           "isSouthAfrica": true
         },
         {
+          "name": "Virgin Bet",
+          "key": "virginbet",
+          "odds": 2.85,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
+          "odds": 2.85,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 2.55,
+          "odds": 2.7,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 2.55,
+          "odds": 2.7,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -1652,13 +1736,6 @@
       "datetime": "2027-01-05T19:30:00Z",
       "bookmakers": [
         {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 1.76,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Matchbook",
           "key": "matchbook",
           "odds": 1.76,
@@ -1668,7 +1745,14 @@
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 1.76,
+          "odds": 1.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 1.74,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -1708,6 +1792,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 1.7,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
           "name": "888sport",
           "key": "sport888",
           "odds": 1.7,
@@ -1717,6 +1808,13 @@
         {
           "name": "William Hill",
           "key": "williamhill",
+          "odds": 1.7,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
           "odds": 1.7,
           "url": "#",
           "isSouthAfrica": false
@@ -1764,13 +1862,6 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 1.67,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
-        },
-        {
           "name": "Bet Victor",
           "key": "betvictor",
           "odds": 1.61,
@@ -1796,9 +1887,9 @@
       "datetime": "2027-01-05T19:30:00Z",
       "bookmakers": [
         {
-          "name": "Matchbook",
-          "key": "matchbook",
-          "odds": 1.62,
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 1.63,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -1810,8 +1901,8 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Smarkets",
-          "key": "smarkets",
+          "name": "Matchbook",
+          "key": "matchbook",
           "odds": 1.61,
           "url": "#",
           "isSouthAfrica": false
@@ -1838,6 +1929,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
+          "odds": 1.6,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Ladbrokes",
           "key": "ladbrokes_uk",
           "odds": 1.6,
@@ -1845,9 +1943,9 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
-          "odds": 1.58,
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 1.57,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -1866,13 +1964,6 @@
           "isSouthAfrica": false
         },
         {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 1.55,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Casumo",
           "key": "casumo",
           "odds": 1.55,
@@ -1887,18 +1978,25 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Grosvenor",
-          "key": "grosvenor",
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 1.55,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
           "odds": 1.55,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 1.53,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 1.55,
+          "url": "#",
+          "isSouthAfrica": false
         },
         {
           "name": "Virgin Bet",
@@ -2003,16 +2101,23 @@
           "isSouthAfrica": false
         },
         {
-          "name": "LeoVegas",
-          "key": "leovegas",
+          "name": "Sky Bet",
+          "key": "skybet",
           "odds": 4.75,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Sky Bet",
-          "key": "skybet",
+          "name": "BoyleSports",
+          "key": "boylesports",
           "odds": 4.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 4.7,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -2086,13 +2191,6 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 4.5,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Matchbook",
-          "key": "matchbook",
           "odds": 4.4,
           "url": "#",
           "isSouthAfrica": false
@@ -2101,6 +2199,20 @@
           "name": "Betfair",
           "key": "betfair_ex_uk",
           "odds": 4.4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 4.33,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Matchbook",
+          "key": "matchbook",
+          "odds": 4.3,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -2228,107 +2340,114 @@
       "datetime": "2027-01-06T19:30:00Z",
       "bookmakers": [
         {
-          "name": "Matchbook",
-          "key": "matchbook",
-          "odds": 2.2,
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 2.3,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 2.16,
+          "name": "Matchbook",
+          "key": "matchbook",
+          "odds": 2.28,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 2.16,
+          "odds": 2.28,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Unibet (UK)",
           "key": "unibet_uk",
-          "odds": 2.15,
+          "odds": 2.25,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Coral",
           "key": "coral",
-          "odds": 2.15,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 2.12,
+          "odds": 2.25,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "LeoVegas",
           "key": "leovegas",
-          "odds": 2.1,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 2.1,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Paddy Power",
-          "key": "paddypower",
-          "odds": 2.1,
+          "odds": 2.2,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
-          "odds": 2.1,
+          "odds": 2.2,
           "url": "#",
           "isSouthAfrica": false
-        },
-        {
-          "name": "Sky Bet",
-          "key": "skybet",
-          "odds": 2.1,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 2.1,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
         },
         {
           "name": "William Hill",
           "key": "williamhill",
-          "odds": 2.1,
+          "odds": 2.2,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "888sport",
           "key": "sport888",
-          "odds": 2.1,
+          "odds": 2.2,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 2.2,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Ladbrokes",
           "key": "ladbrokes_uk",
-          "odds": 2.1,
+          "odds": 2.2,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 2.15,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 2.15,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Sky Bet",
+          "key": "skybet",
+          "odds": 2.15,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 2.15,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 2.12,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -2349,14 +2468,14 @@
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 2,
+          "odds": 2.05,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 2,
+          "odds": 2.05,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -2414,6 +2533,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 3.4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Grosvenor",
           "key": "grosvenor",
           "odds": 3.4,
@@ -2493,14 +2619,14 @@
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 3,
+          "odds": 3.1,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 3,
+          "odds": 3.1,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -2516,20 +2642,6 @@
       "datetime": "2027-01-06T20:15:00Z",
       "bookmakers": [
         {
-          "name": "William Hill",
-          "key": "williamhill",
-          "odds": 3.3,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 3.3,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Smarkets",
           "key": "smarkets",
           "odds": 3.25,
@@ -2537,114 +2649,135 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Matchbook",
-          "key": "matchbook",
-          "odds": 3.25,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 3.25,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "888sport",
-          "key": "sport888",
-          "odds": 3.25,
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 3.15,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Paddy Power",
           "key": "paddypower",
-          "odds": 3.2,
+          "odds": 3.1,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
-          "odds": 3.2,
+          "odds": 3.1,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Matchbook",
+          "key": "matchbook",
+          "odds": 3.1,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 3.1,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Virgin Bet",
           "key": "virginbet",
-          "odds": 3.2,
+          "odds": 3.05,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "LiveScore Bet",
           "key": "livescorebet",
-          "odds": 3.2,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Coral",
-          "key": "coral",
-          "odds": 3.2,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 3.1,
+          "odds": 3.05,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Unibet (UK)",
           "key": "unibet_uk",
-          "odds": 3.1,
+          "odds": 3,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Sky Bet",
           "key": "skybet",
-          "odds": 3.1,
+          "odds": 3,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 3.1,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
+          "name": "888sport",
+          "key": "sport888",
+          "odds": 3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "William Hill",
+          "key": "williamhill",
+          "odds": 3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 3,
+          "url": "#",
+          "isSouthAfrica": false
         },
         {
           "name": "Ladbrokes",
           "key": "ladbrokes_uk",
-          "odds": 3.1,
+          "odds": 3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Coral",
+          "key": "coral",
+          "odds": 3,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "LeoVegas",
           "key": "leovegas",
-          "odds": 3.05,
+          "odds": 2.95,
           "url": "#",
           "isSouthAfrica": false
         },
         {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 2.9,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 2.9,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 2.88,
+          "odds": 2.75,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 2.88,
+          "odds": 2.75,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -2667,29 +2800,8 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Sky Bet",
-          "key": "skybet",
-          "odds": 2.05,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "William Hill",
           "key": "williamhill",
-          "odds": 2.05,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Coral",
-          "key": "coral",
-          "odds": 2.05,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Ladbrokes",
-          "key": "ladbrokes_uk",
           "odds": 2.05,
           "url": "#",
           "isSouthAfrica": false
@@ -2723,8 +2835,8 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
+          "name": "Sky Bet",
+          "key": "skybet",
           "odds": 2,
           "url": "#",
           "isSouthAfrica": false
@@ -2744,8 +2856,22 @@
           "isSouthAfrica": false
         },
         {
-          "name": "LeoVegas",
-          "key": "leovegas",
+          "name": "Coral",
+          "key": "coral",
+          "odds": 2,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Ladbrokes",
+          "key": "ladbrokes_uk",
+          "odds": 2,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
           "odds": 1.98,
           "url": "#",
           "isSouthAfrica": false
@@ -2772,6 +2898,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 1.95,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Betway 🇿🇦",
           "key": "betway",
           "odds": 1.95,
@@ -2779,16 +2912,23 @@
           "isSouthAfrica": true
         },
         {
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 1.95,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 1.87,
+          "odds": 1.85,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 1.87,
+          "odds": 1.85,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -2806,6 +2946,20 @@
         {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
+          "odds": 4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfair Sportsbook",
+          "key": "betfair_sb_uk",
           "odds": 4,
           "url": "#",
           "isSouthAfrica": false
@@ -2832,8 +2986,8 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair Sportsbook",
-          "key": "betfair_sb_uk",
+          "name": "Sky Bet",
+          "key": "skybet",
           "odds": 3.9,
           "url": "#",
           "isSouthAfrica": false
@@ -2869,20 +3023,6 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 3.8,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Paddy Power",
-          "key": "paddypower",
-          "odds": 3.8,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Sky Bet",
-          "key": "skybet",
           "odds": 3.8,
           "url": "#",
           "isSouthAfrica": false
@@ -2941,16 +3081,16 @@
       "datetime": "2027-01-19T17:45:00Z",
       "bookmakers": [
         {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 1.8,
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 1.79,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 1.79,
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 1.77,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -2960,6 +3100,13 @@
           "odds": 1.75,
           "url": "#",
           "isSouthAfrica": false
+        },
+        {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 1.75,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
         },
         {
           "name": "Coral",
@@ -3002,13 +3149,6 @@
           "odds": 1.73,
           "url": "#",
           "isSouthAfrica": false
-        },
-        {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 1.73,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
         },
         {
           "name": "888sport",
@@ -3243,16 +3383,23 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
-          "odds": 1.98,
+          "name": "888sport",
+          "key": "sport888",
+          "odds": 2,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 1.95,
+          "name": "William Hill",
+          "key": "williamhill",
+          "odds": 2,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
+          "odds": 1.98,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -3278,16 +3425,9 @@
           "isSouthAfrica": false
         },
         {
-          "name": "888sport",
-          "key": "sport888",
-          "odds": 1.95,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "William Hill",
-          "key": "williamhill",
-          "odds": 1.95,
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 1.94,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -3459,14 +3599,14 @@
         {
           "name": "LiveScore Bet",
           "key": "livescorebet",
-          "odds": 1.84,
+          "odds": 1.83,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Virgin Bet",
           "key": "virginbet",
-          "odds": 1.84,
+          "odds": 1.83,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -3492,13 +3632,6 @@
           "name": "Grosvenor",
           "key": "grosvenor",
           "odds": 2.33,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 2.32,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -3538,8 +3671,8 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Smarkets",
-          "key": "smarkets",
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
           "odds": 2.26,
           "url": "#",
           "isSouthAfrica": false
@@ -3576,6 +3709,13 @@
           "name": "BoyleSports",
           "key": "boylesports",
           "odds": 2.25,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 2.24,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -3756,6 +3896,13 @@
       "datetime": "2027-01-19T20:00:00Z",
       "bookmakers": [
         {
+          "name": "Ladbrokes",
+          "key": "ladbrokes_uk",
+          "odds": 1.17,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Coral",
           "key": "coral",
           "odds": 1.17,
@@ -3800,13 +3947,6 @@
         {
           "name": "Virgin Bet",
           "key": "virginbet",
-          "odds": 1.15,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Ladbrokes",
-          "key": "ladbrokes_uk",
           "odds": 1.15,
           "url": "#",
           "isSouthAfrica": false
@@ -4051,6 +4191,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 2.34,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "LiveScore Bet",
           "key": "livescorebet",
           "odds": 2.33,
@@ -4065,16 +4212,9 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 2.32,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 2.3,
+          "odds": 2.32,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -4174,13 +4314,6 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 7.5,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Smarkets",
           "key": "smarkets",
           "odds": 7.4,
@@ -4197,6 +4330,13 @@
         {
           "name": "Paddy Power",
           "key": "paddypower",
+          "odds": 7,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Grosvenor",
+          "key": "grosvenor",
           "odds": 7,
           "url": "#",
           "isSouthAfrica": false
@@ -4290,13 +4430,6 @@
       "datetime": "2027-01-20T20:00:00Z",
       "bookmakers": [
         {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 4.3,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Smarkets",
           "key": "smarkets",
           "odds": 4.2,
@@ -4313,6 +4446,13 @@
         {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
+          "odds": 4.2,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
           "odds": 4.2,
           "url": "#",
           "isSouthAfrica": false
@@ -4592,13 +4732,6 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 3.1,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Casumo",
           "key": "casumo",
           "odds": 3.1,
@@ -4608,13 +4741,6 @@
         {
           "name": "Unibet (UK)",
           "key": "unibet_uk",
-          "odds": 3.1,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
           "odds": 3.1,
           "url": "#",
           "isSouthAfrica": false
@@ -4658,6 +4784,20 @@
           "name": "BoyleSports",
           "key": "boylesports",
           "odds": 3.1,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 3.05,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 3.05,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -5084,13 +5224,6 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 1.49,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "LiveScore Bet",
           "key": "livescorebet",
           "odds": 1.49,
@@ -5112,9 +5245,16 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 1.47,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.47,
+          "odds": 1.45,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -5193,29 +5333,36 @@
       "datetime": "2027-01-02T13:00:00Z",
       "bookmakers": [
         {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 5.4,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 5.3,
+          "odds": 5.6,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 5.3,
+          "odds": 5.6,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 5.5,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
+          "odds": 5,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
           "odds": 5,
           "url": "#",
           "isSouthAfrica": false
@@ -5228,8 +5375,36 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Sky Bet",
+          "key": "skybet",
+          "odds": 5,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 5,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
           "name": "Betfair Sportsbook",
           "key": "betfair_sb_uk",
+          "odds": 5,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Coral",
+          "key": "coral",
+          "odds": 5,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Ladbrokes",
+          "key": "ladbrokes_uk",
           "odds": 5,
           "url": "#",
           "isSouthAfrica": false
@@ -5242,6 +5417,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 4.8,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "LiveScore Bet",
           "key": "livescorebet",
           "odds": 4.8,
@@ -5249,16 +5431,9 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Coral",
-          "key": "coral",
-          "odds": 4.8,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Ladbrokes",
-          "key": "ladbrokes_uk",
-          "odds": 4.8,
+          "name": "William Hill",
+          "key": "williamhill",
+          "odds": 4.75,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -5270,44 +5445,9 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
-          "odds": 4.75,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Sky Bet",
-          "key": "skybet",
-          "odds": 4.75,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 4.75,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
-        },
-        {
           "name": "Virgin Bet",
           "key": "virginbet",
           "odds": 4.7,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "William Hill",
-          "key": "williamhill",
-          "odds": 4.6,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 4.6,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -5321,14 +5461,14 @@
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 4.2,
+          "odds": 4.33,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 4.2,
+          "odds": 4.33,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -5346,140 +5486,140 @@
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 2.76,
+          "odds": 2.94,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 2.76,
+          "odds": 2.94,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 2.74,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfair Sportsbook",
-          "key": "betfair_sb_uk",
-          "odds": 2.63,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
-          "odds": 2.62,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Paddy Power",
-          "key": "paddypower",
-          "odds": 2.62,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "William Hill",
-          "key": "williamhill",
-          "odds": 2.6,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
-          "odds": 2.6,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Sky Bet",
-          "key": "skybet",
-          "odds": 2.6,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Coral",
-          "key": "coral",
-          "odds": 2.6,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 2.55,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 2.55,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 2.55,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 2.5,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "BoyleSports",
-          "key": "boylesports",
-          "odds": 2.5,
+          "odds": 2.92,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betway 🇿🇦",
           "key": "betway",
-          "odds": 2.5,
+          "odds": 2.8,
           "url": "https://betway.co.za",
           "isSouthAfrica": true
         },
         {
+          "name": "Betfair Sportsbook",
+          "key": "betfair_sb_uk",
+          "odds": 2.8,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
+          "odds": 2.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
+          "odds": 2.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 2.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Coral",
+          "key": "coral",
+          "odds": 2.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Ladbrokes",
           "key": "ladbrokes_uk",
-          "odds": 2.5,
+          "odds": 2.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "William Hill",
+          "key": "williamhill",
+          "odds": 2.7,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 2.7,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 2.7,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Sky Bet",
+          "key": "skybet",
+          "odds": 2.7,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 2.62,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 2.6,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
+          "odds": 2.6,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Virgin Bet",
           "key": "virginbet",
-          "odds": 2.48,
+          "odds": 2.55,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 2.4,
+          "odds": 2.5,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 2.4,
+          "odds": 2.5,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -5495,6 +5635,20 @@
       "datetime": "2027-01-02T17:30:00Z",
       "bookmakers": [
         {
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 1.7,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Matchbook",
+          "key": "matchbook",
+          "odds": 1.7,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Smarkets",
           "key": "smarkets",
           "odds": 1.69,
@@ -5502,16 +5656,16 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 1.69,
+          "name": "Betfair Sportsbook",
+          "key": "betfair_sb_uk",
+          "odds": 1.67,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Matchbook",
-          "key": "matchbook",
-          "odds": 1.69,
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
+          "odds": 1.65,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -5530,6 +5684,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 1.64,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
           "odds": 1.62,
@@ -5544,13 +5705,6 @@
           "isSouthAfrica": false
         },
         {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 1.62,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Casumo",
           "key": "casumo",
           "odds": 1.62,
@@ -5558,8 +5712,8 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
           "odds": 1.62,
           "url": "#",
           "isSouthAfrica": false
@@ -5572,8 +5726,8 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair Sportsbook",
-          "key": "betfair_sb_uk",
+          "name": "Sky Bet",
+          "key": "skybet",
           "odds": 1.62,
           "url": "#",
           "isSouthAfrica": false
@@ -5593,8 +5747,8 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Sky Bet",
-          "key": "skybet",
+          "name": "Virgin Bet",
+          "key": "virginbet",
           "odds": 1.6,
           "url": "#",
           "isSouthAfrica": false
@@ -5603,20 +5757,6 @@
           "name": "BoyleSports",
           "key": "boylesports",
           "odds": 1.6,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 1.57,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Virgin Bet",
-          "key": "virginbet",
-          "odds": 1.57,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -5648,35 +5788,21 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 17.51,
+          "odds": 16,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 16.5,
+          "odds": 16,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 16.5,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 15,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Paddy Power",
-          "key": "paddypower",
-          "odds": 15,
+          "odds": 16,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -5688,43 +5814,22 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 14,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 14,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "LiveScore Bet",
           "key": "livescorebet",
-          "odds": 14,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
-          "odds": 14,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Sky Bet",
-          "key": "skybet",
-          "odds": 14,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
-          "odds": 13,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "William Hill",
-          "key": "williamhill",
-          "odds": 13,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
           "odds": 13,
           "url": "#",
           "isSouthAfrica": false
@@ -5737,51 +5842,86 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
+          "name": "Sky Bet",
+          "key": "skybet",
           "odds": 13,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
+          "odds": 12,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "William Hill",
+          "key": "williamhill",
+          "odds": 12,
+          "url": "#",
+          "isSouthAfrica": false
         },
         {
           "name": "LeoVegas",
           "key": "leovegas",
-          "odds": 12,
+          "odds": 11,
           "url": "#",
           "isSouthAfrica": false
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 11,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
+          "odds": 11,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 11,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
         },
         {
           "name": "BoyleSports",
           "key": "boylesports",
-          "odds": 12,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Bet Victor",
-          "key": "betvictor",
-          "odds": 11,
+          "odds": 9.5,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Coral",
           "key": "coral",
-          "odds": 11,
+          "odds": 9.5,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Ladbrokes",
           "key": "ladbrokes_uk",
-          "odds": 11,
+          "odds": 9.5,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Bet Victor",
+          "key": "betvictor",
+          "odds": 9,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 10.5,
+          "odds": 9,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -5804,16 +5944,23 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
+          "name": "Matchbook",
+          "key": "matchbook",
           "odds": 1.98,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Matchbook",
-          "key": "matchbook",
-          "odds": 1.98,
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 1.97,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
+          "odds": 1.93,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -5860,25 +6007,11 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
-          "odds": 1.9,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Grosvenor",
-          "key": "grosvenor",
+          "name": "Betway 🇿🇦",
+          "key": "betway",
           "odds": 1.88,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 1.87,
-          "url": "#",
-          "isSouthAfrica": false
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
         },
         {
           "name": "Paddy Power",
@@ -5888,15 +6021,15 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Casumo",
-          "key": "casumo",
+          "name": "Grosvenor",
+          "key": "grosvenor",
           "odds": 1.85,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Virgin Bet",
-          "key": "virginbet",
+          "name": "Casumo",
+          "key": "casumo",
           "odds": 1.85,
           "url": "#",
           "isSouthAfrica": false
@@ -5909,11 +6042,18 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 1.85,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
+          "odds": 1.83,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Virgin Bet",
+          "key": "virginbet",
+          "odds": 1.81,
+          "url": "#",
+          "isSouthAfrica": false
         },
         {
           "name": "BoyleSports",
@@ -6101,27 +6241,34 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 4.5,
+          "odds": 4.6,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 4.5,
+          "odds": 4.6,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 4.5,
+          "odds": 4.6,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Grosvenor",
           "key": "grosvenor",
+          "odds": 4.5,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
           "odds": 4.4,
           "url": "#",
           "isSouthAfrica": false
@@ -6129,28 +6276,14 @@
         {
           "name": "Betfair Sportsbook",
           "key": "betfair_sb_uk",
-          "odds": 4.4,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 4.35,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
           "odds": 4.33,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Paddy Power",
-          "key": "paddypower",
-          "odds": 4.33,
+          "name": "Virgin Bet",
+          "key": "virginbet",
+          "odds": 4.3,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -6162,9 +6295,16 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Virgin Bet",
-          "key": "virginbet",
-          "odds": 4.25,
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
+          "odds": 4.2,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 4.2,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -6213,7 +6353,7 @@
         {
           "name": "Betway 🇿🇦",
           "key": "betway",
-          "odds": 3.8,
+          "odds": 4,
           "url": "https://betway.co.za",
           "isSouthAfrica": true
         },
@@ -6227,14 +6367,14 @@
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 3.6,
+          "odds": 3.5,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 3.6,
+          "odds": 3.5,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -6403,21 +6543,21 @@
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 1.99,
+          "odds": 1.98,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 1.99,
+          "odds": 1.98,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.98,
+          "odds": 1.97,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -6436,29 +6576,8 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair Sportsbook",
-          "key": "betfair_sb_uk",
-          "odds": 1.95,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 1.91,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Paddy Power",
-          "key": "paddypower",
-          "odds": 1.91,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Sky Bet",
-          "key": "skybet",
+          "name": "LeoVegas",
+          "key": "leovegas",
           "odds": 1.91,
           "url": "#",
           "isSouthAfrica": false
@@ -6471,11 +6590,11 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
+          "name": "Betfair Sportsbook",
+          "key": "betfair_sb_uk",
           "odds": 1.91,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
+          "url": "#",
+          "isSouthAfrica": false
         },
         {
           "name": "Betfred (UK)",
@@ -6485,15 +6604,15 @@
           "isSouthAfrica": false
         },
         {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 1.9,
-          "url": "#",
-          "isSouthAfrica": false
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 1.88,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
         },
         {
-          "name": "BoyleSports",
-          "key": "boylesports",
+          "name": "Paddy Power",
+          "key": "paddypower",
           "odds": 1.87,
           "url": "#",
           "isSouthAfrica": false
@@ -6506,9 +6625,30 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 1.85,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Sky Bet",
+          "key": "skybet",
+          "odds": 1.85,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "LiveScore Bet",
           "key": "livescorebet",
           "odds": 1.84,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 1.83,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -6545,23 +6685,23 @@
       "datetime": "2027-01-04T20:00:00Z",
       "bookmakers": [
         {
-          "name": "Matchbook",
-          "key": "matchbook",
-          "odds": 1.75,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.73,
+          "odds": 1.74,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 1.73,
+          "odds": 1.74,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Matchbook",
+          "key": "matchbook",
+          "odds": 1.74,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -6636,6 +6776,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 1.67,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
           "name": "LiveScore Bet",
           "key": "livescorebet",
           "odds": 1.65,
@@ -6655,13 +6802,6 @@
           "odds": 1.65,
           "url": "#",
           "isSouthAfrica": false
-        },
-        {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 1.65,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
         },
         {
           "name": "Bet Victor",
@@ -6710,6 +6850,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
+          "odds": 2.6,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Unibet (UK)",
           "key": "unibet_uk",
           "odds": 2.55,
@@ -6724,8 +6871,8 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
+          "name": "Casumo",
+          "key": "casumo",
           "odds": 2.5,
           "url": "#",
           "isSouthAfrica": false
@@ -6759,15 +6906,22 @@
           "isSouthAfrica": true
         },
         {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 2.4,
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 2.38,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Grosvenor",
-          "key": "grosvenor",
+          "name": "Betano (UK)",
+          "key": "betano_uk",
+          "odds": 2.38,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Bet Victor",
+          "key": "betvictor",
           "odds": 2.38,
           "url": "#",
           "isSouthAfrica": false
@@ -6783,20 +6937,6 @@
           "name": "Virgin Bet",
           "key": "virginbet",
           "odds": 2.32,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betano (UK)",
-          "key": "betano_uk",
-          "odds": 2.3,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Bet Victor",
-          "key": "betvictor",
-          "odds": 2.3,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -6923,14 +7063,14 @@
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 2.44,
+          "odds": 2.4,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 2.42,
+          "odds": 2.38,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -6959,6 +7099,13 @@
           "name": "LiveScore Bet",
           "key": "livescorebet",
           "odds": 2.32,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 2.3,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -6994,13 +7141,6 @@
           "name": "Virgin Bet",
           "key": "virginbet",
           "odds": 2.28,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 2.25,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -7079,6 +7219,13 @@
           "isSouthAfrica": true
         },
         {
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 1.06,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Casumo",
           "key": "casumo",
           "odds": 1.05,
@@ -7132,15 +7279,22 @@
       "datetime": "2027-01-10T13:00:00Z",
       "bookmakers": [
         {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 2.32,
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 2.36,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 2.34,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Grosvenor",
+          "key": "grosvenor",
           "odds": 2.32,
           "url": "#",
           "isSouthAfrica": false
@@ -7167,13 +7321,6 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 2.28,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "LiveScore Bet",
           "key": "livescorebet",
           "odds": 2.28,
@@ -7183,6 +7330,13 @@
         {
           "name": "LeoVegas",
           "key": "leovegas",
+          "odds": 2.25,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
           "odds": 2.25,
           "url": "#",
           "isSouthAfrica": false
@@ -7209,16 +7363,9 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 2.2,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Betway 🇿🇦",
           "key": "betway",
-          "odds": 2.2,
+          "odds": 2.25,
           "url": "https://betway.co.za",
           "isSouthAfrica": true
         },
@@ -7232,14 +7379,14 @@
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 2.1,
+          "odds": 2.15,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 2.1,
+          "odds": 2.15,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -7285,14 +7432,14 @@
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 2.96,
+          "odds": 2.98,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 2.92,
+          "odds": 2.94,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -7311,6 +7458,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 2.88,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Paddy Power",
           "key": "paddypower",
           "odds": 2.88,
@@ -7325,25 +7479,18 @@
           "isSouthAfrica": false
         },
         {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 2.8,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 2.8,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Betway 🇿🇦",
           "key": "betway",
           "odds": 2.8,
           "url": "https://betway.co.za",
           "isSouthAfrica": true
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 2.75,
+          "url": "#",
+          "isSouthAfrica": false
         },
         {
           "name": "BoyleSports",
@@ -7387,7 +7534,7 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.66,
+          "odds": 1.65,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -7529,6 +7676,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 1.91,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "William Hill",
           "key": "williamhill",
           "odds": 1.91,
@@ -7578,13 +7732,6 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 1.85,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Virgin Bet",
           "key": "virginbet",
           "odds": 1.85,
@@ -7626,7 +7773,7 @@
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 12,
+          "odds": 11.5,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -7640,6 +7787,13 @@
         {
           "name": "Grosvenor",
           "key": "grosvenor",
+          "odds": 10.5,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Sky Bet",
+          "key": "skybet",
           "odds": 10.5,
           "url": "#",
           "isSouthAfrica": false
@@ -7694,13 +7848,6 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Sky Bet",
-          "key": "skybet",
-          "odds": 9.5,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "LeoVegas",
           "key": "leovegas",
           "odds": 9,
@@ -7747,13 +7894,6 @@
       "datetime": "2027-01-11T20:00:00Z",
       "bookmakers": [
         {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 1.92,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
           "odds": 1.91,
@@ -7789,16 +7929,23 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Smarkets",
-          "key": "smarkets",
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
           "odds": 1.88,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
           "odds": 1.88,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 1.87,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -7870,22 +8017,29 @@
       "datetime": "2027-01-02T11:30:00Z",
       "bookmakers": [
         {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 2.88,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 2.88,
+          "odds": 3,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Matchbook",
           "key": "matchbook",
+          "odds": 3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 2.98,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Paddy Power",
+          "key": "paddypower",
           "odds": 2.88,
           "url": "#",
           "isSouthAfrica": false
@@ -7893,6 +8047,62 @@
         {
           "name": "Betfair Sportsbook",
           "key": "betfair_sb_uk",
+          "odds": 2.88,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "William Hill",
+          "key": "williamhill",
+          "odds": 2.8,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
+          "odds": 2.8,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 2.8,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "888sport",
+          "key": "sport888",
+          "odds": 2.8,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
+          "odds": 2.8,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 2.8,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
+          "name": "Ladbrokes",
+          "key": "ladbrokes_uk",
+          "odds": 2.8,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Coral",
+          "key": "coral",
           "odds": 2.8,
           "url": "#",
           "isSouthAfrica": false
@@ -7900,20 +8110,13 @@
         {
           "name": "LeoVegas",
           "key": "leovegas",
-          "odds": 2.7,
+          "odds": 2.75,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
-          "odds": 2.7,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Paddy Power",
-          "key": "paddypower",
+          "name": "BoyleSports",
+          "key": "boylesports",
           "odds": 2.7,
           "url": "#",
           "isSouthAfrica": false
@@ -7926,51 +8129,16 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 2.7,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
-        },
-        {
-          "name": "Coral",
-          "key": "coral",
-          "odds": 2.7,
+          "name": "Virgin Bet",
+          "key": "virginbet",
+          "odds": 2.63,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "William Hill",
-          "key": "williamhill",
-          "odds": 2.62,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 2.62,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "888sport",
-          "key": "sport888",
-          "odds": 2.62,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
-          "odds": 2.62,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Ladbrokes",
-          "key": "ladbrokes_uk",
-          "odds": 2.62,
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
+          "odds": 2.63,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -7982,37 +8150,16 @@
           "isSouthAfrica": false
         },
         {
-          "name": "BoyleSports",
-          "key": "boylesports",
-          "odds": 2.6,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Virgin Bet",
-          "key": "virginbet",
-          "odds": 2.55,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 2.55,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 2.55,
+          "odds": 2.6,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 2.55,
+          "odds": 2.6,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -8028,23 +8175,37 @@
       "datetime": "2027-01-02T14:00:00Z",
       "bookmakers": [
         {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 3.6,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 3.6,
+          "odds": 3.75,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 3.6,
+          "odds": 3.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 3.7,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 3.5,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
+          "name": "Betfair Sportsbook",
+          "key": "betfair_sb_uk",
+          "odds": 3.5,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -8056,8 +8217,15 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Grosvenor",
-          "key": "grosvenor",
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 3.4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
           "odds": 3.4,
           "url": "#",
           "isSouthAfrica": false
@@ -8077,9 +8245,37 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair Sportsbook",
-          "key": "betfair_sb_uk",
+          "name": "Ladbrokes",
+          "key": "ladbrokes_uk",
           "odds": 3.4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Coral",
+          "key": "coral",
+          "odds": 3.4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Virgin Bet",
+          "key": "virginbet",
+          "odds": 3.35,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
+          "odds": 3.35,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 3.35,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -8098,58 +8294,9 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 3.3,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "888sport",
           "key": "sport888",
           "odds": 3.3,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Virgin Bet",
-          "key": "virginbet",
-          "odds": 3.3,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 3.3,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 3.3,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
-        },
-        {
-          "name": "Coral",
-          "key": "coral",
-          "odds": 3.3,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Ladbrokes",
-          "key": "ladbrokes_uk",
-          "odds": 3.25,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
-          "odds": 3.2,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -8188,34 +8335,83 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 2.36,
+          "odds": 2.42,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 2.36,
+          "odds": 2.42,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 2.36,
+          "odds": 2.42,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
+          "odds": 2.38,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
           "odds": 2.3,
           "url": "#",
           "isSouthAfrica": false
         },
         {
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
+          "odds": 2.3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 2.3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 2.3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 2.3,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
           "name": "Betfair Sportsbook",
           "key": "betfair_sb_uk",
+          "odds": 2.3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Ladbrokes",
+          "key": "ladbrokes_uk",
+          "odds": 2.3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Coral",
+          "key": "coral",
           "odds": 2.3,
           "url": "#",
           "isSouthAfrica": false
@@ -8228,20 +8424,6 @@
           "isSouthAfrica": false
         },
         {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 2.25,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
-          "odds": 2.25,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "888sport",
           "key": "sport888",
           "odds": 2.25,
@@ -8249,30 +8431,30 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 2.25,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
-        },
-        {
-          "name": "Coral",
-          "key": "coral",
+          "name": "Virgin Bet",
+          "key": "virginbet",
           "odds": 2.25,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 2.2,
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
+          "odds": 2.25,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Sky Bet",
+          "key": "skybet",
+          "odds": 2.25,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Grosvenor",
           "key": "grosvenor",
-          "odds": 2.2,
+          "odds": 2.23,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -8284,51 +8466,16 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Paddy Power",
-          "key": "paddypower",
-          "odds": 2.2,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Sky Bet",
-          "key": "skybet",
-          "odds": 2.2,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Ladbrokes",
-          "key": "ladbrokes_uk",
-          "odds": 2.2,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Virgin Bet",
-          "key": "virginbet",
-          "odds": 2.17,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 2.17,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 2.1,
+          "odds": 2.15,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 2.1,
+          "odds": 2.15,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -8344,78 +8491,57 @@
       "datetime": "2027-01-02T17:00:00Z",
       "bookmakers": [
         {
-          "name": "Ladbrokes",
-          "key": "ladbrokes_uk",
-          "odds": 1.48,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Coral",
-          "key": "coral",
-          "odds": 1.48,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 1.48,
+          "odds": 1.44,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 1.48,
+          "odds": 1.44,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.47,
+          "odds": 1.43,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 1.45,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 1.44,
+          "name": "Virgin Bet",
+          "key": "virginbet",
+          "odds": 1.41,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
-          "odds": 1.44,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 1.42,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
-          "odds": 1.42,
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
+          "odds": 1.41,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "William Hill",
           "key": "williamhill",
+          "odds": 1.4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 1.4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
           "odds": 1.4,
           "url": "#",
           "isSouthAfrica": false
@@ -8428,6 +8554,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
+          "odds": 1.4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Grosvenor",
           "key": "grosvenor",
           "odds": 1.4,
@@ -8435,15 +8568,15 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Paddy Power",
-          "key": "paddypower",
+          "name": "Ladbrokes",
+          "key": "ladbrokes_uk",
           "odds": 1.4,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Sky Bet",
-          "key": "skybet",
+          "name": "Coral",
+          "key": "coral",
           "odds": 1.4,
           "url": "#",
           "isSouthAfrica": false
@@ -8456,37 +8589,51 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Virgin Bet",
-          "key": "virginbet",
+          "name": "Betway 🇿🇦",
+          "key": "betway",
           "odds": 1.38,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 1.36,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 1.38,
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 1.36,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Sky Bet",
+          "key": "skybet",
+          "odds": 1.36,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "BoyleSports",
           "key": "boylesports",
-          "odds": 1.36,
+          "odds": 1.33,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 1.36,
+          "odds": 1.3,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 1.36,
+          "odds": 1.3,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -8504,56 +8651,21 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 4.5,
+          "odds": 4.3,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 4.5,
+          "odds": 4.3,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 4.5,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfair Sportsbook",
-          "key": "betfair_sb_uk",
-          "odds": 4.4,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 4.35,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Paddy Power",
-          "key": "paddypower",
-          "odds": 4.33,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
-          "odds": 4.25,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
-          "odds": 4.2,
+          "odds": 4.3,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -8565,64 +8677,50 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 4.2,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfair Sportsbook",
+          "key": "betfair_sb_uk",
+          "odds": 4.2,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
+          "odds": 4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
+          "odds": 4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "LiveScore Bet",
           "key": "livescorebet",
-          "odds": 4.2,
+          "odds": 4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 4,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Sky Bet",
           "key": "skybet",
-          "odds": 4.2,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 4.1,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "William Hill",
-          "key": "williamhill",
-          "odds": 4,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 4,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "888sport",
-          "key": "sport888",
-          "odds": 4,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "BoyleSports",
-          "key": "boylesports",
-          "odds": 4,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 4,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
-        },
-        {
-          "name": "Ladbrokes",
-          "key": "ladbrokes_uk",
           "odds": 4,
           "url": "#",
           "isSouthAfrica": false
@@ -8635,16 +8733,65 @@
           "isSouthAfrica": false
         },
         {
+          "name": "William Hill",
+          "key": "williamhill",
+          "odds": 3.9,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 3.9,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 3.9,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "888sport",
+          "key": "sport888",
+          "odds": 3.9,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Ladbrokes",
+          "key": "ladbrokes_uk",
+          "odds": 3.9,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 3.8,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 3.8,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 3.6,
+          "odds": 3.5,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 3.6,
+          "odds": 3.5,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -8660,6 +8807,13 @@
       "datetime": "2027-01-03T11:30:00Z",
       "bookmakers": [
         {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 1.26,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Betfair",
           "key": "betfair_ex_uk",
           "odds": 1.26,
@@ -8676,13 +8830,6 @@
         {
           "name": "Unibet (UK)",
           "key": "unibet_uk",
-          "odds": 1.25,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Smarkets",
-          "key": "smarkets",
           "odds": 1.25,
           "url": "#",
           "isSouthAfrica": false
@@ -8820,21 +8967,28 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 3.65,
+          "odds": 3.7,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 3.65,
+          "odds": 3.7,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 3.65,
+          "odds": 3.7,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 3.5,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -8853,8 +9007,8 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Paddy Power",
-          "key": "paddypower",
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
           "odds": 3.4,
           "url": "#",
           "isSouthAfrica": false
@@ -8863,6 +9017,13 @@
           "name": "Sky Bet",
           "key": "skybet",
           "odds": 3.4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 3.3,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -8895,8 +9056,8 @@
           "isSouthAfrica": true
         },
         {
-          "name": "Casumo",
-          "key": "casumo",
+          "name": "LeoVegas",
+          "key": "leovegas",
           "odds": 3.25,
           "url": "#",
           "isSouthAfrica": false
@@ -8909,23 +9070,9 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
-          "odds": 3.25,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "William Hill",
           "key": "williamhill",
           "odds": 3.25,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 3.2,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -8976,6 +9123,20 @@
       "datetime": "2027-01-03T14:00:00Z",
       "bookmakers": [
         {
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 1.29,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Matchbook",
+          "key": "matchbook",
+          "odds": 1.29,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Smarkets",
           "key": "smarkets",
           "odds": 1.28,
@@ -8985,20 +9146,6 @@
         {
           "name": "Coral",
           "key": "coral",
-          "odds": 1.28,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 1.28,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Matchbook",
-          "key": "matchbook",
           "odds": 1.28,
           "url": "#",
           "isSouthAfrica": false
@@ -9134,22 +9281,22 @@
       "datetime": "2027-01-03T17:00:00Z",
       "bookmakers": [
         {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 8,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 8,
+          "odds": 8.2,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Matchbook",
           "key": "matchbook",
+          "odds": 8.2,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Smarkets",
+          "key": "smarkets",
           "odds": 8,
           "url": "#",
           "isSouthAfrica": false
@@ -9292,6 +9439,20 @@
       "datetime": "2027-01-03T19:45:00Z",
       "bookmakers": [
         {
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 4.3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Matchbook",
+          "key": "matchbook",
+          "odds": 4.3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Smarkets",
           "key": "smarkets",
           "odds": 4.2,
@@ -9299,16 +9460,23 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 4.2,
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
+          "odds": 4,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Matchbook",
-          "key": "matchbook",
-          "odds": 4.2,
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Sky Bet",
+          "key": "skybet",
+          "odds": 4,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -9327,29 +9495,8 @@
           "isSouthAfrica": false
         },
         {
-          "name": "BoyleSports",
-          "key": "boylesports",
-          "odds": 3.8,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Coral",
           "key": "coral",
-          "odds": 3.8,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Paddy Power",
-          "key": "paddypower",
-          "odds": 3.8,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Sky Bet",
-          "key": "skybet",
           "odds": 3.8,
           "url": "#",
           "isSouthAfrica": false
@@ -9362,8 +9509,22 @@
           "isSouthAfrica": true
         },
         {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
+          "name": "888sport",
+          "key": "sport888",
+          "odds": 3.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "William Hill",
+          "key": "williamhill",
+          "odds": 3.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
           "odds": 3.75,
           "url": "#",
           "isSouthAfrica": false
@@ -9378,20 +9539,6 @@
         {
           "name": "LeoVegas",
           "key": "leovegas",
-          "odds": 3.7,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "888sport",
-          "key": "sport888",
-          "odds": 3.7,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "William Hill",
-          "key": "williamhill",
           "odds": 3.7,
           "url": "#",
           "isSouthAfrica": false
@@ -9580,13 +9727,6 @@
       "datetime": "2027-01-05T17:30:00Z",
       "bookmakers": [
         {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 2.44,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Betfair",
           "key": "betfair_ex_uk",
           "odds": 2.44,
@@ -9596,6 +9736,13 @@
         {
           "name": "Matchbook",
           "key": "matchbook",
+          "odds": 2.44,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Smarkets",
+          "key": "smarkets",
           "odds": 2.42,
           "url": "#",
           "isSouthAfrica": false
@@ -9617,6 +9764,13 @@
         {
           "name": "LeoVegas",
           "key": "leovegas",
+          "odds": 2.3,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
           "odds": 2.3,
           "url": "#",
           "isSouthAfrica": false
@@ -9655,13 +9809,6 @@
           "odds": 2.3,
           "url": "https://betway.co.za",
           "isSouthAfrica": true
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 2.25,
-          "url": "#",
-          "isSouthAfrica": false
         },
         {
           "name": "BoyleSports",
@@ -9717,6 +9864,13 @@
       "datetime": "2027-01-05T19:45:00Z",
       "bookmakers": [
         {
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 1.77,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Matchbook",
           "key": "matchbook",
           "odds": 1.77,
@@ -9724,23 +9878,16 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 1.76,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Grosvenor",
           "key": "grosvenor",
           "odds": 1.76,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 1.76,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 1.75,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -9761,20 +9908,6 @@
         {
           "name": "William Hill",
           "key": "williamhill",
-          "odds": 1.75,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Paddy Power",
-          "key": "paddypower",
-          "odds": 1.75,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Sky Bet",
-          "key": "skybet",
           "odds": 1.75,
           "url": "#",
           "isSouthAfrica": false
@@ -9815,11 +9948,25 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 1.73,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Betway 🇿🇦",
           "key": "betway",
           "odds": 1.73,
           "url": "https://betway.co.za",
           "isSouthAfrica": true
+        },
+        {
+          "name": "Sky Bet",
+          "key": "skybet",
+          "odds": 1.73,
+          "url": "#",
+          "isSouthAfrica": false
         },
         {
           "name": "BoyleSports",
@@ -9991,15 +10138,29 @@
       "datetime": "2027-01-06T14:00:00Z",
       "bookmakers": [
         {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
-          "odds": 2.38,
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 2.4,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Smarkets",
-          "key": "smarkets",
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 2.4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Matchbook",
+          "key": "matchbook",
+          "odds": 2.4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
           "odds": 2.38,
           "url": "#",
           "isSouthAfrica": false
@@ -10014,20 +10175,6 @@
         {
           "name": "William Hill",
           "key": "williamhill",
-          "odds": 2.38,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 2.38,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Matchbook",
-          "key": "matchbook",
           "odds": 2.38,
           "url": "#",
           "isSouthAfrica": false
@@ -10170,6 +10317,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 2,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Sky Bet",
           "key": "skybet",
           "odds": 2,
@@ -10180,13 +10334,6 @@
           "name": "Grosvenor",
           "key": "grosvenor",
           "odds": 1.97,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 1.95,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -10404,28 +10551,28 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 2.76,
+          "odds": 2.74,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 2.76,
+          "odds": 2.74,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Matchbook",
           "key": "matchbook",
-          "odds": 2.76,
+          "odds": 2.74,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
-          "odds": 2.62,
+          "odds": 2.6,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -10516,14 +10663,14 @@
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 2.38,
+          "odds": 2.3,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 2.38,
+          "odds": 2.3,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -10676,15 +10823,15 @@
       "datetime": "2027-01-07T19:45:00Z",
       "bookmakers": [
         {
-          "name": "Matchbook",
-          "key": "matchbook",
-          "odds": 1.43,
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 1.42,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
+          "name": "Matchbook",
+          "key": "matchbook",
           "odds": 1.42,
           "url": "#",
           "isSouthAfrica": false
@@ -10813,6 +10960,27 @@
       "datetime": "2027-01-08T19:30:00Z",
       "bookmakers": [
         {
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 1.68,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Matchbook",
+          "key": "matchbook",
+          "odds": 1.68,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 1.67,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
           "odds": 1.67,
@@ -10844,20 +11012,6 @@
           "name": "William Hill",
           "key": "williamhill",
           "odds": 1.67,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 1.67,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 1.66,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -10966,14 +11120,14 @@
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 3.2,
+          "odds": 3.1,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 3.15,
+          "odds": 3.05,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -11117,14 +11271,14 @@
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 1.89,
+          "odds": 1.9,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.88,
+          "odds": 1.89,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -11440,7 +11594,7 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.68,
+          "odds": 1.67,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -11473,15 +11627,15 @@
           "isSouthAfrica": false
         },
         {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 1.64,
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 1.62,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Casumo",
-          "key": "casumo",
+          "name": "LeoVegas",
+          "key": "leovegas",
           "odds": 1.62,
           "url": "#",
           "isSouthAfrica": false
@@ -12030,7 +12184,7 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 6.2,
+          "odds": 6.4,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -12209,20 +12363,27 @@
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 1.63,
+          "odds": 1.64,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.62,
+          "odds": 1.63,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Unibet (UK)",
           "key": "unibet_uk",
+          "odds": 1.62,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
           "odds": 1.62,
           "url": "#",
           "isSouthAfrica": false
@@ -12242,8 +12403,29 @@
           "isSouthAfrica": false
         },
         {
+          "name": "William Hill",
+          "key": "williamhill",
+          "odds": 1.62,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "LiveScore Bet",
           "key": "livescorebet",
+          "odds": 1.61,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 1.61,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
+          "name": "888sport",
+          "key": "sport888",
           "odds": 1.61,
           "url": "#",
           "isSouthAfrica": false
@@ -12254,20 +12436,6 @@
           "odds": 1.6,
           "url": "#",
           "isSouthAfrica": false
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 1.6,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 1.6,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
         },
         {
           "name": "BoyleSports",
@@ -12330,13 +12498,6 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair",
-          "key": "betfair_ex_uk",
-          "odds": 3.3,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Coral",
           "key": "coral",
           "odds": 3.25,
@@ -12347,6 +12508,13 @@
           "name": "Ladbrokes",
           "key": "ladbrokes_uk",
           "odds": 3.25,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfair",
+          "key": "betfair_ex_uk",
+          "odds": 3.2,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -12439,6 +12607,20 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Coral",
+          "key": "coral",
+          "odds": 1.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Ladbrokes",
+          "key": "ladbrokes_uk",
+          "odds": 1.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
           "odds": 1.73,
@@ -12448,20 +12630,6 @@
         {
           "name": "Unibet (UK)",
           "key": "unibet_uk",
-          "odds": 1.73,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Coral",
-          "key": "coral",
-          "odds": 1.73,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Ladbrokes",
-          "key": "ladbrokes_uk",
           "odds": 1.73,
           "url": "#",
           "isSouthAfrica": false
@@ -12569,6 +12737,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Coral",
+          "key": "coral",
+          "odds": 2.62,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
           "odds": 2.6,
@@ -12592,13 +12767,6 @@
         {
           "name": "Sky Bet",
           "key": "skybet",
-          "odds": 2.6,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Coral",
-          "key": "coral",
           "odds": 2.6,
           "url": "#",
           "isSouthAfrica": false
@@ -12676,7 +12844,7 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.33,
+          "odds": 1.31,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -13193,7 +13361,14 @@
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 2.56,
+          "odds": 2.6,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 2.58,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -13208,13 +13383,6 @@
           "name": "Grosvenor",
           "key": "grosvenor",
           "odds": 2.55,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 2.54,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -13309,28 +13477,70 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 2.84,
+          "odds": 2.94,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 2.82,
+          "odds": 2.94,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Coral",
+          "key": "coral",
+          "odds": 2.8,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Ladbrokes",
+          "key": "ladbrokes_uk",
+          "odds": 2.8,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair Sportsbook",
           "key": "betfair_sb_uk",
-          "odds": 2.75,
+          "odds": 2.8,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Casumo",
           "key": "casumo",
-          "odds": 2.7,
+          "odds": 2.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
+          "odds": 2.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 2.75,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 2.75,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Sky Bet",
+          "key": "skybet",
+          "odds": 2.75,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -13342,60 +13552,32 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
-          "odds": 2.7,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Coral",
-          "key": "coral",
-          "odds": 2.7,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Ladbrokes",
-          "key": "ladbrokes_uk",
-          "odds": 2.7,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Paddy Power",
-          "key": "paddypower",
-          "odds": 2.7,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Sky Bet",
-          "key": "skybet",
-          "odds": 2.7,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "William Hill",
           "key": "williamhill",
-          "odds": 2.62,
+          "odds": 2.7,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "888sport",
           "key": "sport888",
-          "odds": 2.62,
+          "odds": 2.7,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 2.63,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
           "odds": 2.62,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
+          "url": "#",
+          "isSouthAfrica": false
         },
         {
           "name": "Betfred (UK)",
@@ -13405,30 +13587,16 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 2.55,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "BoyleSports",
-          "key": "boylesports",
-          "odds": 2.5,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
           "name": "Virgin Bet",
           "key": "virginbet",
-          "odds": 2.5,
+          "odds": 2.55,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "LiveScore Bet",
           "key": "livescorebet",
-          "odds": 2.5,
+          "odds": 2.55,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -13460,140 +13628,140 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.99,
+          "odds": 2.1,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 1.99,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 1.95,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
-          "odds": 1.95,
+          "odds": 2.1,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Coral",
           "key": "coral",
-          "odds": 1.95,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Ladbrokes",
-          "key": "ladbrokes_uk",
-          "odds": 1.95,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfair Sportsbook",
-          "key": "betfair_sb_uk",
-          "odds": 1.95,
+          "odds": 2.05,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Casumo",
           "key": "casumo",
-          "odds": 1.91,
+          "odds": 2,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "888sport",
-          "key": "sport888",
-          "odds": 1.91,
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 2,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "William Hill",
-          "key": "williamhill",
-          "odds": 1.91,
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
+          "odds": 2,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Ladbrokes",
+          "key": "ladbrokes_uk",
+          "odds": 2,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Paddy Power",
           "key": "paddypower",
-          "odds": 1.91,
+          "odds": 2,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betway 🇿🇦",
           "key": "betway",
-          "odds": 1.88,
+          "odds": 2,
           "url": "https://betway.co.za",
           "isSouthAfrica": true
         },
         {
+          "name": "Betfair Sportsbook",
+          "key": "betfair_sb_uk",
+          "odds": 2,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "888sport",
+          "key": "sport888",
+          "odds": 1.95,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "William Hill",
+          "key": "williamhill",
+          "odds": 1.95,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Sky Bet",
           "key": "skybet",
-          "odds": 1.87,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 1.85,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "BoyleSports",
-          "key": "boylesports",
-          "odds": 1.83,
+          "odds": 1.95,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfred (UK)",
           "key": "betfred_uk",
-          "odds": 1.83,
+          "odds": 1.95,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Virgin Bet",
-          "key": "virginbet",
-          "odds": 1.82,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LiveScore Bet",
-          "key": "livescorebet",
-          "odds": 1.82,
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 1.91,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 1.8,
+          "odds": 1.9,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 1.8,
+          "odds": 1.9,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 1.88,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Virgin Bet",
+          "key": "virginbet",
+          "odds": 1.86,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LiveScore Bet",
+          "key": "livescorebet",
+          "odds": 1.86,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -13637,8 +13805,8 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Betfair Sportsbook",
-          "key": "betfair_sb_uk",
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
           "odds": 1.5,
           "url": "#",
           "isSouthAfrica": false
@@ -13658,6 +13826,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 1.48,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Betway 🇿🇦",
           "key": "betway",
           "odds": 1.48,
@@ -13667,28 +13842,28 @@
         {
           "name": "LeoVegas",
           "key": "leovegas",
-          "odds": 1.45,
+          "odds": 1.47,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 1.45,
+          "name": "Betfair Sportsbook",
+          "key": "betfair_sb_uk",
+          "odds": 1.47,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Virgin Bet",
           "key": "virginbet",
-          "odds": 1.45,
+          "odds": 1.46,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "LiveScore Bet",
           "key": "livescorebet",
-          "odds": 1.45,
+          "odds": 1.46,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -13723,13 +13898,6 @@
         {
           "name": "Sky Bet",
           "key": "skybet",
-          "odds": 1.44,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
           "odds": 1.44,
           "url": "#",
           "isSouthAfrica": false
@@ -13762,70 +13930,126 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.64,
+          "odds": 1.73,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 1.64,
+          "odds": 1.73,
           "url": "#",
           "isSouthAfrica": false
-        },
-        {
-          "name": "William Hill",
-          "key": "williamhill",
-          "odds": 1.62,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "888sport",
-          "key": "sport888",
-          "odds": 1.61,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 1.61,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Coral",
-          "key": "coral",
-          "odds": 1.61,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Ladbrokes",
-          "key": "ladbrokes_uk",
-          "odds": 1.61,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betway 🇿🇦",
-          "key": "betway",
-          "odds": 1.6,
-          "url": "https://betway.co.za",
-          "isSouthAfrica": true
         },
         {
           "name": "Betfair Sportsbook",
           "key": "betfair_sb_uk",
-          "odds": 1.6,
+          "odds": 1.7,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Casumo",
+          "key": "casumo",
+          "odds": 1.67,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 1.67,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Unibet (UK)",
           "key": "unibet_uk",
-          "odds": 1.58,
+          "odds": 1.67,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "William Hill",
+          "key": "williamhill",
+          "odds": 1.67,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "888sport",
+          "key": "sport888",
+          "odds": 1.67,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "BoyleSports",
+          "key": "boylesports",
+          "odds": 1.67,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Coral",
+          "key": "coral",
+          "odds": 1.67,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Ladbrokes",
+          "key": "ladbrokes_uk",
+          "odds": 1.67,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 1.67,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Sky Bet",
+          "key": "skybet",
+          "odds": 1.67,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betway 🇿🇦",
+          "key": "betway",
+          "odds": 1.67,
+          "url": "https://betway.co.za",
+          "isSouthAfrica": true
+        },
+        {
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
+          "odds": 1.62,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Grosvenor",
+          "key": "grosvenor",
+          "odds": 1.6,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betano (UK)",
+          "key": "betano_uk",
+          "odds": 1.6,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Bet Victor",
+          "key": "betvictor",
+          "odds": 1.6,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -13840,62 +14064,6 @@
           "name": "LiveScore Bet",
           "key": "livescorebet",
           "odds": 1.58,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 1.57,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 1.57,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "BoyleSports",
-          "key": "boylesports",
-          "odds": 1.57,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Paddy Power",
-          "key": "paddypower",
-          "odds": 1.57,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Sky Bet",
-          "key": "skybet",
-          "odds": 1.57,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
-          "odds": 1.57,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betano (UK)",
-          "key": "betano_uk",
-          "odds": 1.53,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Bet Victor",
-          "key": "betvictor",
-          "odds": 1.53,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -13913,62 +14081,48 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 3.9,
+          "odds": 3.7,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 3.8,
+          "odds": 3.7,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Betfair Sportsbook",
           "key": "betfair_sb_uk",
-          "odds": 3.7,
+          "odds": 3.6,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Paddy Power",
           "key": "paddypower",
-          "odds": 3.6,
+          "odds": 3.5,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Sky Bet",
           "key": "skybet",
-          "odds": 3.6,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Unibet (UK)",
-          "key": "unibet_uk",
           "odds": 3.5,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 3.45,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Grosvenor",
-          "key": "grosvenor",
-          "odds": 3.45,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Casumo",
           "key": "casumo",
+          "odds": 3.4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Unibet (UK)",
+          "key": "unibet_uk",
           "odds": 3.4,
           "url": "#",
           "isSouthAfrica": false
@@ -13983,6 +14137,13 @@
         {
           "name": "888sport",
           "key": "sport888",
+          "odds": 3.4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Grosvenor",
+          "key": "grosvenor",
           "odds": 3.4,
           "url": "#",
           "isSouthAfrica": false
@@ -14009,22 +14170,29 @@
           "isSouthAfrica": true
         },
         {
+          "name": "Betfred (UK)",
+          "key": "betfred_uk",
+          "odds": 3.4,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 3.35,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "Virgin Bet",
           "key": "virginbet",
-          "odds": 3.35,
+          "odds": 3.3,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "LiveScore Bet",
           "key": "livescorebet",
-          "odds": 3.35,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Betfred (UK)",
-          "key": "betfred_uk",
           "odds": 3.3,
           "url": "#",
           "isSouthAfrica": false
@@ -14039,14 +14207,14 @@
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 3.1,
+          "odds": 3,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 3.1,
+          "odds": 3,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -14064,7 +14232,7 @@
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 4.1,
+          "odds": 4.2,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -14243,7 +14411,7 @@
         {
           "name": "Unibet (UK)",
           "key": "unibet_uk",
-          "odds": 1.35,
+          "odds": 1.34,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -14366,14 +14534,14 @@
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 1.93,
+          "odds": 1.95,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 1.92,
+          "odds": 1.94,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -14394,7 +14562,7 @@
         {
           "name": "Betfair Sportsbook",
           "key": "betfair_sb_uk",
-          "odds": 1.91,
+          "odds": 1.9,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -14409,13 +14577,6 @@
           "name": "Unibet (UK)",
           "key": "unibet_uk",
           "odds": 1.88,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Paddy Power",
-          "key": "paddypower",
-          "odds": 1.87,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -14436,6 +14597,13 @@
         {
           "name": "888sport",
           "key": "sport888",
+          "odds": 1.85,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Paddy Power",
+          "key": "paddypower",
           "odds": 1.85,
           "url": "#",
           "isSouthAfrica": false
@@ -14492,14 +14660,14 @@
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 1.77,
+          "odds": 1.8,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 1.77,
+          "odds": 1.8,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -14517,14 +14685,14 @@
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
-          "odds": 5.4,
+          "odds": 5.5,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Smarkets",
           "key": "smarkets",
-          "odds": 5.3,
+          "odds": 5.4,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -14538,6 +14706,34 @@
         {
           "name": "Coral",
           "key": "coral",
+          "odds": 5,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Paddy Power",
+          "key": "paddypower",
+          "odds": 5,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Sky Bet",
+          "key": "skybet",
+          "odds": 5,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Betfair Sportsbook",
+          "key": "betfair_sb_uk",
+          "odds": 5,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "LeoVegas",
+          "key": "leovegas",
           "odds": 4.8,
           "url": "#",
           "isSouthAfrica": false
@@ -14550,15 +14746,15 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Grosvenor",
-          "key": "grosvenor",
+          "name": "Casumo",
+          "key": "casumo",
           "odds": 4.75,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Paddy Power",
-          "key": "paddypower",
+          "name": "Grosvenor",
+          "key": "grosvenor",
           "odds": 4.75,
           "url": "#",
           "isSouthAfrica": false
@@ -14569,20 +14765,6 @@
           "odds": 4.75,
           "url": "https://betway.co.za",
           "isSouthAfrica": true
-        },
-        {
-          "name": "Betfair Sportsbook",
-          "key": "betfair_sb_uk",
-          "odds": 4.75,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "LeoVegas",
-          "key": "leovegas",
-          "odds": 4.7,
-          "url": "#",
-          "isSouthAfrica": false
         },
         {
           "name": "LiveScore Bet",
@@ -14599,15 +14781,15 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Casumo",
-          "key": "casumo",
+          "name": "888sport",
+          "key": "sport888",
           "odds": 4.6,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "Sky Bet",
-          "key": "skybet",
+          "name": "William Hill",
+          "key": "williamhill",
           "odds": 4.6,
           "url": "#",
           "isSouthAfrica": false
@@ -14616,20 +14798,6 @@
           "name": "Betfred (UK)",
           "key": "betfred_uk",
           "odds": 4.6,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "888sport",
-          "key": "sport888",
-          "odds": 4.5,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "William Hill",
-          "key": "williamhill",
-          "odds": 4.5,
           "url": "#",
           "isSouthAfrica": false
         },
@@ -14643,14 +14811,14 @@
         {
           "name": "Betano (UK)",
           "key": "betano_uk",
-          "odds": 4.1,
+          "odds": 4.2,
           "url": "#",
           "isSouthAfrica": false
         },
         {
           "name": "Bet Victor",
           "key": "betvictor",
-          "odds": 4.1,
+          "odds": 4.2,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -14665,13 +14833,6 @@
       "market": "Marseille to win",
       "datetime": "2027-01-15T19:45:00Z",
       "bookmakers": [
-        {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 2.3,
-          "url": "#",
-          "isSouthAfrica": false
-        },
         {
           "name": "Betfair",
           "key": "betfair_ex_uk",
@@ -14760,6 +14921,13 @@
           "name": "Bet Victor",
           "key": "betvictor",
           "odds": 2.15,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 1.51,
           "url": "#",
           "isSouthAfrica": false
         }
@@ -15184,15 +15352,15 @@
           "isSouthAfrica": false
         },
         {
-          "name": "Casumo",
-          "key": "casumo",
-          "odds": 1.6,
+          "name": "LeoVegas",
+          "key": "leovegas",
+          "odds": 1.62,
           "url": "#",
           "isSouthAfrica": false
         },
         {
-          "name": "LeoVegas",
-          "key": "leovegas",
+          "name": "Casumo",
+          "key": "casumo",
           "odds": 1.6,
           "url": "#",
           "isSouthAfrica": false
@@ -15212,6 +15380,13 @@
           "isSouthAfrica": false
         },
         {
+          "name": "Smarkets",
+          "key": "smarkets",
+          "odds": 1.55,
+          "url": "#",
+          "isSouthAfrica": false
+        },
+        {
           "name": "LiveScore Bet",
           "key": "livescorebet",
           "odds": 1.55,
@@ -15222,13 +15397,6 @@
           "name": "Virgin Bet",
           "key": "virginbet",
           "odds": 1.55,
-          "url": "#",
-          "isSouthAfrica": false
-        },
-        {
-          "name": "Smarkets",
-          "key": "smarkets",
-          "odds": 1.53,
           "url": "#",
           "isSouthAfrica": false
         }

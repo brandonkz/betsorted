@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:51:32.289Z",
+  "updatedAt": "2027-01-02T13:28:15.532Z",
   "events": [
     {
       "id": 659518,
@@ -16,31 +16,31 @@
           "prob": 0.745,
           "pct": 74.5,
           "fairDec": 1.34,
-          "vol": 1641590.098732
+          "vol": 1641913.251542
         },
         {
           "name": "Manchester City",
           "flag": "",
-          "prob": 0.0905,
-          "pct": 9,
-          "fairDec": 11.05,
-          "vol": 3968373.736659
+          "prob": 0.091,
+          "pct": 9.1,
+          "fairDec": 10.99,
+          "vol": 3984881.95881
         },
         {
           "name": "Brighton",
           "flag": "",
-          "prob": 0.0675,
-          "pct": 6.8,
-          "fairDec": 14.81,
-          "vol": 1431873.547503
+          "prob": 0.0715,
+          "pct": 7.1,
+          "fairDec": 13.99,
+          "vol": 1432457.434492
         },
         {
           "name": "Liverpool",
           "flag": "",
-          "prob": 0.0655,
-          "pct": 6.6,
-          "fairDec": 15.27,
-          "vol": 1495094.784658
+          "prob": 0.0705,
+          "pct": 7,
+          "fairDec": 14.18,
+          "vol": 1501860.944658
         },
         {
           "name": "Chelsea",
@@ -48,23 +48,23 @@
           "prob": 0.0165,
           "pct": 1.7,
           "fairDec": 60.61,
-          "vol": 1530002.868907
+          "vol": 1530101.592437
         },
         {
           "name": "Leeds United",
           "flag": "",
-          "prob": 0.0065,
-          "pct": 0.7,
-          "fairDec": 153.85,
-          "vol": 1570729.841022
+          "prob": 0.006,
+          "pct": 0.6,
+          "fairDec": 166.67,
+          "vol": 1570779.741022
         },
         {
           "name": "Aston Villa",
           "flag": "",
-          "prob": 0.0045,
+          "prob": 0.0035,
           "pct": 0.4,
-          "fairDec": 222.22,
-          "vol": 2095700.344272
+          "fairDec": 285.71,
+          "vol": 2120945.954272
         },
         {
           "name": "Tottenham",
@@ -72,7 +72,7 @@
           "prob": 0.0025,
           "pct": 0.3,
           "fairDec": 400,
-          "vol": 1722559.404904
+          "vol": 1722607.215904
         },
         {
           "name": "Brentford",
@@ -80,15 +80,15 @@
           "prob": 0.0015,
           "pct": 0.1,
           "fairDec": 666.67,
-          "vol": 1999566.772022
+          "vol": 1999614.379022
         },
         {
-          "name": "Manchester United",
+          "name": "Newcastle United",
           "flag": "",
           "prob": 0.0015,
           "pct": 0.1,
           "fairDec": 666.67,
-          "vol": 1801135.389933
+          "vol": 1801260.455997
         }
       ]
     },
@@ -107,7 +107,7 @@
           "prob": 0.225,
           "pct": 22.5,
           "fairDec": 4.44,
-          "vol": 2359018.448239
+          "vol": 2359301.056937
         },
         {
           "name": "Real Madrid",
@@ -115,7 +115,7 @@
           "prob": 0.195,
           "pct": 19.5,
           "fairDec": 5.13,
-          "vol": 1799115.083222
+          "vol": 1799688.833222
         },
         {
           "name": "Paris Saint-Germain",
@@ -123,7 +123,7 @@
           "prob": 0.145,
           "pct": 14.5,
           "fairDec": 6.9,
-          "vol": 2402198.055237
+          "vol": 2402698.055237
         },
         {
           "name": "Arsenal",
@@ -131,7 +131,7 @@
           "prob": 0.115,
           "pct": 11.5,
           "fairDec": 8.7,
-          "vol": 1155082.902886
+          "vol": 1155084.026476
         },
         {
           "name": "Bayern Munich",
@@ -139,7 +139,7 @@
           "prob": 0.085,
           "pct": 8.5,
           "fairDec": 11.76,
-          "vol": 1034629.562944
+          "vol": 1034652.102944
         },
         {
           "name": "Manchester City",
@@ -147,7 +147,7 @@
           "prob": 0.0535,
           "pct": 5.3,
           "fairDec": 18.69,
-          "vol": 1470185.453244
+          "vol": 1475579.56234
         },
         {
           "name": "Liverpool",
@@ -155,7 +155,7 @@
           "prob": 0.041,
           "pct": 4.1,
           "fairDec": 24.39,
-          "vol": 989694.467994
+          "vol": 993652.247994
         },
         {
           "name": "Atlético Madrid",
@@ -163,7 +163,7 @@
           "prob": 0.018,
           "pct": 1.8,
           "fairDec": 55.56,
-          "vol": 1153637.778313
+          "vol": 1156160.186607
         },
         {
           "name": "Como",
@@ -171,7 +171,7 @@
           "prob": 0.015,
           "pct": 1.5,
           "fairDec": 66.67,
-          "vol": 1129755.512318
+          "vol": 1134755.952318
         },
         {
           "name": "Borussia Dortmund",
@@ -195,9 +195,9 @@
         {
           "name": "Bournemouth",
           "flag": "",
-          "prob": 0.163,
+          "prob": 0.1625,
           "pct": 16.3,
-          "fairDec": 6.13,
+          "fairDec": 6.15,
           "vol": 27468.099607
         },
         {
@@ -230,7 +230,7 @@
           "prob": 0.085,
           "pct": 8.5,
           "fairDec": 11.76,
-          "vol": 45037.628388
+          "vol": 45044.268388
         },
         {
           "name": "Crystal Palace",
@@ -238,7 +238,7 @@
           "prob": 0.055,
           "pct": 5.5,
           "fairDec": 18.18,
-          "vol": 23432.876828
+          "vol": 23439.576828
         },
         {
           "name": "Union Saint-Gilloise",
@@ -254,7 +254,7 @@
           "prob": 0.0315,
           "pct": 3.1,
           "fairDec": 31.75,
-          "vol": 14130.793354
+          "vol": 14149.113354
         },
         {
           "name": "Lyon",
@@ -267,10 +267,10 @@
         {
           "name": "Sunderland",
           "flag": "",
-          "prob": 0.0255,
-          "pct": 2.5,
-          "fairDec": 39.22,
-          "vol": 15592.455
+          "prob": 0.026,
+          "pct": 2.6,
+          "fairDec": 38.46,
+          "vol": 15602.565
         }
       ]
     },
@@ -286,25 +286,25 @@
         {
           "name": "Barcelona",
           "flag": "",
-          "prob": 0.86,
-          "pct": 86,
-          "fairDec": 1.16,
-          "vol": 859139.095512
+          "prob": 0.855,
+          "pct": 85.5,
+          "fairDec": 1.17,
+          "vol": 859146.842179
         },
         {
           "name": "Real Madrid",
           "flag": "",
-          "prob": 0.115,
-          "pct": 11.5,
-          "fairDec": 8.7,
-          "vol": 983162.890173
+          "prob": 0.12,
+          "pct": 12,
+          "fairDec": 8.33,
+          "vol": 987750.600173
         },
         {
           "name": "Atlético Madrid",
           "flag": "",
-          "prob": 0.0045,
-          "pct": 0.4,
-          "fairDec": 222.22,
+          "prob": 0.0055,
+          "pct": 0.5,
+          "fairDec": 181.82,
           "vol": 771620.591293
         },
         {
@@ -321,7 +321,7 @@
           "prob": 0.0015,
           "pct": 0.1,
           "fairDec": 666.67,
-          "vol": 613344.283203
+          "vol": 613360.095203
         },
         {
           "name": "Villarreal",
@@ -380,46 +380,46 @@
           "prob": 0.445,
           "pct": 44.5,
           "fairDec": 2.25,
-          "vol": 161273.456544
+          "vol": 161320.123212
         },
         {
           "name": "Lazio",
           "flag": "",
-          "prob": 0.2775,
-          "pct": 27.8,
-          "fairDec": 3.6,
-          "vol": 120823.781421
+          "prob": 0.271,
+          "pct": 27.1,
+          "fairDec": 3.69,
+          "vol": 122277.829187
         },
         {
           "name": "Roma",
           "flag": "",
-          "prob": 0.101,
+          "prob": 0.1005,
           "pct": 10.1,
-          "fairDec": 9.9,
-          "vol": 140812.923888
+          "fairDec": 9.95,
+          "vol": 140832.531732
         },
         {
           "name": "AC Milan",
           "flag": "",
-          "prob": 0.0765,
-          "pct": 7.6,
-          "fairDec": 13.07,
+          "prob": 0.0755,
+          "pct": 7.5,
+          "fairDec": 13.25,
           "vol": 99073.579151
         },
         {
           "name": "Como",
           "flag": "",
-          "prob": 0.051,
-          "pct": 5.1,
-          "fairDec": 19.61,
+          "prob": 0.0465,
+          "pct": 4.7,
+          "fairDec": 21.51,
           "vol": 102981.266366
         },
         {
           "name": "Juventus",
           "flag": "",
-          "prob": 0.007,
+          "prob": 0.0065,
           "pct": 0.7,
-          "fairDec": 142.86,
+          "fairDec": 153.85,
           "vol": 70711.109525
         },
         {
@@ -471,23 +471,23 @@
           "prob": 0.655,
           "pct": 65.5,
           "fairDec": 1.53,
-          "vol": 169871.215759
+          "vol": 169878.588054
         },
         {
           "name": "Bayer Leverkusen",
           "flag": "",
-          "prob": 0.2015,
+          "prob": 0.202,
           "pct": 20.2,
-          "fairDec": 4.96,
+          "fairDec": 4.95,
           "vol": 138093.907127
         },
         {
           "name": "Borussia Dortmund",
           "flag": "",
-          "prob": 0.115,
-          "pct": 11.5,
-          "fairDec": 8.7,
-          "vol": 121588.75585
+          "prob": 0.11,
+          "pct": 11,
+          "fairDec": 9.09,
+          "vol": 121697.08585
         },
         {
           "name": "SC Freiburg",
@@ -562,7 +562,7 @@
           "prob": 0.95,
           "pct": 95,
           "fairDec": 1.05,
-          "vol": 223898.077723
+          "vol": 223914.74439
         },
         {
           "name": "Marseille",
@@ -626,7 +626,7 @@
           "prob": 0.0015,
           "pct": 0.1,
           "fairDec": 666.67,
-          "vol": 109261.701896
+          "vol": 109263.801896
         },
         {
           "name": "Toulouse",
@@ -634,7 +634,7 @@
           "prob": 0.0015,
           "pct": 0.1,
           "fairDec": 666.67,
-          "vol": 55477.305666
+          "vol": 55480.608666
         }
       ]
     }
